@@ -1,0 +1,31 @@
+[
+    {
+      "id": 1,
+      "role": "ReactJS Developer - Intern",
+      "organisation": "RedPluto Analytics",
+      "startDate": "June, 2025",
+      "endDate": "July,2025",
+      "location": "Bengluru, India",
+      "experiences": [
+        "Worked with  Different Projects",
+        "Worked with RedPluto product Team in FrontEnd Page"
+      ],
+      "imageSrc": "company/google.png"
+    },
+    {
+      "id": 1,
+      "role": "Shopify Developer ",
+      "organisation": "Sahajanand Foods Specilites LLP",
+      "startDate": "Feb, 2025",
+      "endDate": "Mrch,2025",
+      "location": "Trichy, India",
+      "experiences": [
+        "Worked with  Sahajanand Foods Specilites LLP Website Development ",
+        "Worked with Sahajanand Foods Specilites LLP Online Bussiness Management"
+      ],
+      "imageSrc": "company/google.png"
+    }
+   
+     
+    
+  ]

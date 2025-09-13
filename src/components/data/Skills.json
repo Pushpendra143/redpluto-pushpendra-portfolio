@@ -1,0 +1,49 @@
+[
+    {
+      "title": "HTML",
+      "imageSrc": "skills/html.png"
+    },
+    {
+      "title": "CSS",
+      "imageSrc": "skills/css.png"
+    },
+    {
+      "title": "Bootstrap",
+      "imageSrc": "skills/bootstrap.png"
+    },
+    {
+      "title": "JavaScript",
+      "imageSrc": "skills/javascript.png"
+    },
+    {
+      "title": "React ",
+      "imageSrc": "skills/react.png"
+    },
+    {
+      "title": "Node JS",
+      "imageSrc": "skills/node.png"
+    },
+    {
+      "title":"Firebase",
+      "imageSrc":"skills/firebase.png"
+    },
+    {
+      "title":"My-SQL",
+      "imageSrc":"skills/logo-mysql.png"
+    },
+    {
+      "title":"NEXT JS",
+      "imageSrc":"skills/next.js.png"
+    },
+    
+    {
+      "title":"JAVA",
+      "imageSrc":"skills/javapng.png"
+    },
+    {
+      "title":"Machine Learning",
+      "imageSrc":"skills/firebase.png"
+    }
+    
+    
+  ]
